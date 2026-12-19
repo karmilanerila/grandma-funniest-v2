@@ -1,3 +1,7 @@
+"""Grandma's funniest one-liner: she gives the bank scammer her late
+husband's PIN, he apologises to her, and Sunday dinner is still on.
+"""
+
 import os
 
 LINE = (
